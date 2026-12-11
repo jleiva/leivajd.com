@@ -18,7 +18,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,css}\""
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,css}\"",
+    "verify": "tsx scripts/verify.ts"
   },
   "dependencies": {
     "gray-matter": "4.0.3",
@@ -40,7 +41,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "microformats-parser": "3.0.0",
     "prettier": "3.10.1",
+    "rehype-parse": "9.0.1",
     "tsx": "4.23.15",
     "typescript": "^5"
   }
