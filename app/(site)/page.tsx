@@ -38,13 +38,13 @@ export default function Home() {
           </a>{" "}
           es la casa <em>online</em> de{" "}
           <span className="p-name">José Leiva</span>, un{" "}
-          <span className="p-job-title">web designer</span> que vive en{" "}
-          <span className="p-region">San José</span>,{" "}
+          <span className="p-job-title">web developer</span> que vive en{" "}
+          <span className="p-region">Liberia</span>,{" "}
           <span className="p-country-name">Costa Rica</span>.{" "}
           <span className="p-note">
             Actualmente trabajo para{" "}
-            <a href="https://sysdig.com/">Sysdig.com</a> como full snack
-            developer. Me gusta cocinar, leer y escuchar podcasts.
+            <a href="https://www.reach.security/">Reach Security</a> como full
+            snack developer. Me gusta cocinar, leer y escuchar podcasts.
           </span>
         </p>
 
