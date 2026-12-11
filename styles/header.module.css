@@ -7,27 +7,39 @@
 .logo {
   animation: rainbow 30s ease infinite;
   font-weight: bold;
-  letter-spacing: -.015em;
+  letter-spacing: -0.015em;
   -webkit-background-clip: text;
 }
 
 .logo:hover {
-  background-image: repeating-linear-gradient(45deg,#0880f2,#1978D2,green,orange,red,#0880f2,#1978D2,green,orange,red);
+  background-image: repeating-linear-gradient(
+    45deg,
+    #0880f2,
+    #1978d2,
+    green,
+    orange,
+    red,
+    #0880f2,
+    #1978d2,
+    green,
+    orange,
+    red
+  );
   background-size: 800% 800%;
   color: transparent;
 }
 
 .list {
-    margin: 0;
-    padding: 0;
-  }
+  margin: 0;
+  padding: 0;
+}
 
- .list li {
-    display: inline-block;
-    margin-right: 1vw;
-  }
+.list li {
+  display: inline-block;
+  margin-right: 1vw;
+}
 
- @keyframes rainbow {
+@keyframes rainbow {
   0% {
     background-position: 0 50%;
   }
@@ -37,4 +49,4 @@
   100% {
     background-position: 0 50%;
   }
- } 
+}

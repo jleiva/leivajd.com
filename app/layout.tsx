@@ -1,9 +1,10 @@
 import type { Metadata } from "next"
+import { site } from "@/lib/site"
+import "@/styles/global.css"
 
 export const metadata: Metadata = {
-  title: "leivajd.com",
-  description:
-    "leivajd.com es el website de José Leiva, un web developer que vive en San José, Costa Rica.",
+  title: site.title,
+  description: site.description,
 }
 
 export default function RootLayout({

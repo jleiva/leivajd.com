@@ -1,0 +1,22 @@
+.content {
+  font-size: 0.8125em;
+}
+
+.hide {
+  display: none;
+}
+
+.metadata {
+  color: #7c7c7a;
+  display: flex;
+  font-size: 0.7125em;
+  margin: 0.75em 0;
+}
+
+.metadata a {
+  color: #7c7c7a;
+}
+
+.metadata p {
+  margin: 0;
+}

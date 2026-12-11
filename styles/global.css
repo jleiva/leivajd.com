@@ -1,5 +1,5 @@
-*, 
-:after, 
+*,
+:after,
 :before {
   box-sizing: border-box;
   margin: 0;
@@ -45,17 +45,17 @@ a:link {
 a[href] {
   color: #000;
   text-decoration: underline;
-  text-decoration-color: #1978D2;
+  text-decoration-color: #1978d2;
 }
 
 a:hover {
-  color: #1978D2;
+  color: #1978d2;
   text-decoration: none;
 }
 
 blockquote {
   border-left: 4px solid #bbb;
-  padding: .15em 0 .15em 1.5em;
+  padding: 0.15em 0 0.15em 1.5em;
   margin: 1.25rem 0 1.5rem;
 }
 
@@ -74,7 +74,7 @@ ul {
 }
 
 li {
-  margin-bottom: .25em;
+  margin-bottom: 0.25em;
 }
 
 strong {
@@ -87,23 +87,22 @@ ul {
   margin-bottom: 1.5em;
 }
 
-
 h1 {
   font-size: 1.75em;
   line-height: 1.125;
-  margin-bottom: .5em;
+  margin-bottom: 0.5em;
 }
 
 h2 {
   font-size: 1.25em;
   margin-top: 1.5em;
-  margin-bottom: .5em;
+  margin-bottom: 0.5em;
   position: relative;
 }
 
 h3 {
   font-size: 1em;
-  margin-bottom: .5em
+  margin-bottom: 0.5em;
 }
 
 header {
@@ -117,8 +116,12 @@ main {
 pre {
   background: #f5f2f0;
   color: #000;
-  font-family: Consolas, "Andale Mono WT", "Andale Mono", "Lucida Console", "Lucida Sans Typewriter", "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", "Nimbus Mono L", Monaco, "Courier New", Courier, monospace;
-  font-size: .8em;
+  font-family:
+    Consolas, "Andale Mono WT", "Andale Mono", "Lucida Console",
+    "Lucida Sans Typewriter", "DejaVu Sans Mono", "Bitstream Vera Sans Mono",
+    "Liberation Mono", "Nimbus Mono L", Monaco, "Courier New", Courier,
+    monospace;
+  font-size: 0.8em;
   margin: 1.5em 0;
   padding: 1em;
   text-shadow: 0 1px white;
