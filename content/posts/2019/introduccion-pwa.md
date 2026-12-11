@@ -63,5 +63,5 @@ Con estos post hay que validar que aún aplique, hace 3 meses eran válidos, a h
 - [Progressive Web App Checklist](https://developers.google.com/web/progressive-web-apps/checklist) - Google.
 - [What Web Can Do Today](https://whatwebcando.today/). Util para visualizar el estado de APIs disponibles en el browser.
 - [Serviceworke.rs](https://serviceworke.rs/). Un cookbook de MDN.
-- [PWA Builder](PWA Builder). Un proyecto comunitario de Microsoft.
+- [PWA Builder](https://www.pwabuilder.com/). Un proyecto comunitario de Microsoft.
 - [Workbox](https://developers.google.com/web/tools/workbox/). Es una serie de librerias y modulos de Node que nos permiten facilitan integrar la creación del Service Worker, usando Webpack ó Grunt, y crear estrategias de cache sin tanto boilerplate.

@@ -1,7 +1,7 @@
 .next
 node_modules
 package-lock.json
-src/posts
+content/posts
 legacy-gatsby
 src/styles
 *.md

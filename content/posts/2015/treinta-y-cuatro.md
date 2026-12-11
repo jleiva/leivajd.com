@@ -27,11 +27,11 @@ Treinta y cuatro cosas que he aprendido en treinta y cuatro años.
 17. Siempre hay alguien mejor que uno.
 18. Realmente lo que importa es el proceso/esfuerzo no el resultado.
 19. Nada que valga la pena es fácil.
-20. Dejar de fumar no fue tan difícil como cre&iacutea.
+20. Dejar de fumar no fue tan difícil como creía.
 21. Tener un trabajo con flexibilidad de horario es lo mejor!
 22. No puedo trabajar en algo que no me apasione.
 23. 3.75 de 4 veces los papás tienen razón.
-24. La carne de res no me gustaba tanto como cre&iacutea.
+24. La carne de res no me gustaba tanto como creía.
 25. Las mejores comidas son con la gente que uno quiere.
 26. Cocinar es una de las cosas que más me gustan y disfruto.
 27. Me gusta ver la cara de gente cuando comen algo que cocine.

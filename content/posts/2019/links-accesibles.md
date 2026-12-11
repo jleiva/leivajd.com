@@ -56,7 +56,7 @@ Siempre que una imagen sea el único contenido dentro de un enlace, la imagen DE
 
 ### Acerca del atributo de `title`
 
-No se recomienda utilizar el atributo `title` en elementos <a>. El atributo de title no está expuesto por todos los navegadores de forma accesible, lo que significa que las personas que usan teclados y dispositivos táctiles probablemente nunca verán esa información.
+No se recomienda utilizar el atributo `title` en elementos `<a>`. El atributo de title no está expuesto por todos los navegadores de forma accesible, lo que significa que las personas que usan teclados y dispositivos táctiles probablemente nunca verán esa información.
 
 ## WCAG 2.0 references
 

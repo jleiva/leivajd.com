@@ -1,5 +1,5 @@
 ---
-path: "/comparison-image-cropping-and-resizing-modules"
+path: "/five-responsive-web-design-pitfalls-avoid"
 date: "2012-05-23"
 title: "Five responsive web design pitfalls to avoid"
 type: "recordar"
