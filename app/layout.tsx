@@ -3,7 +3,7 @@ import { site } from "@/lib/site"
 import "@/styles/global.css"
 
 export const metadata: Metadata = {
-  title: site.title,
+  title: { default: site.title, template: `%s | ${site.title}` },
   description: site.description,
 }
 
