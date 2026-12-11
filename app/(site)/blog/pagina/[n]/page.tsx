@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import BlogList, { blogMetadata } from "@/components/BlogList"
+import BlogList, { BLOG_DESCRIPTION } from "@/components/BlogList"
+import { pageMetadata } from "@/lib/metadata"
 import { getNumPages, getPostPage } from "@/lib/posts"
 
 // Pages 2..N. Page 1 is /blog; anything else is a 404.
@@ -12,7 +13,10 @@ export function generateStaticParams() {
   }))
 }
 
-export const metadata: Metadata = { title: "Blog", ...blogMetadata }
+export const metadata: Metadata = pageMetadata({
+  title: "Blog",
+  description: BLOG_DESCRIPTION,
+})
 
 export default async function BlogListPage(
   props: PageProps<"/blog/pagina/[n]">,

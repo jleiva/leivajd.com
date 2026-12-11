@@ -5,4 +5,6 @@ export const site = {
   author: "@leivajd",
   url: "https://leivajd.com",
   postsPerPage: 20,
+  /** The site's link blue, from global.css. */
+  themeColor: "#1c7cbb",
 } as const

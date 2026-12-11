@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import Pagination from "@/components/Pagination"
+import { pageMetadata } from "@/lib/metadata"
 import { getAdjacentPosts, getAllPosts, getPostBySlug } from "@/lib/posts"
 import styles from "@/styles/blog-post.module.css"
 
@@ -18,12 +19,8 @@ export async function generateMetadata(
   const { type, slug } = await props.params
   const post = getPostBySlug(type, slug)
   if (!post) return {}
-  // Untitled notes keep the site's default title (the Gatsby site left it
-  // empty). Passing `title: undefined` would remove it, so omit the key.
-  return {
-    ...(post.title && { title: post.title }),
-    description: post.excerpt,
-  }
+  // Untitled notes keep the site's default title (the Gatsby site left it empty).
+  return pageMetadata({ title: post.title, description: post.excerpt })
 }
 
 export default async function PostPage(props: PageProps<"/[type]/[slug]">) {

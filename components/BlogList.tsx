@@ -49,7 +49,5 @@ export default function BlogList({ posts, currentPage, numPages }: PostPage) {
   )
 }
 
-export const blogMetadata = {
-  description:
-    "Notas sobre front-end de José Leiva, un web developer que vive en San José, Costa Rica.",
-}
+export const BLOG_DESCRIPTION =
+  "Notas sobre front-end de José Leiva, un web developer que vive en San José, Costa Rica."

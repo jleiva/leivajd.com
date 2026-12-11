@@ -2,10 +2,11 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import PostEntry from "@/components/PostEntry"
 import headshot from "@/images/headshot.jpg"
+import { pageMetadata } from "@/lib/metadata"
 import { getAllPosts } from "@/lib/posts"
 import styles from "@/styles/home.module.css"
 
-export const metadata: Metadata = { title: "Inicio" }
+export const metadata: Metadata = pageMetadata({ title: "Inicio" })
 
 const ELSEWHERE = [
   ["https://twitter.com/leivajd", "twitter.com/leivajd"],
