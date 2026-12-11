@@ -54,9 +54,17 @@ typings/
 # dotenv environment variable files
 .env*
 
-# gatsby files
+# gatsby files (legacy, removed in M8)
 .cache/
-public
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# vercel
+.vercel
 
 # Mac files
 .DS_Store

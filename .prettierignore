@@ -1,4 +1,7 @@
-.cache
-package.json
+.next
+node_modules
 package-lock.json
-public
+src/posts
+legacy-gatsby
+src/styles
+*.md
