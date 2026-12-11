@@ -7,7 +7,7 @@ export default function Footer() {
       <p className={styles.copy}>
         Desarrollo y contenido por José David Leiva{" "}
         <span className={styles.date}>
-          Si encontras un error, te agredezco el{" "}
+          Si encontras un error, te agradezco el{" "}
           <a href="https://github.com/jleiva/leivajd.com/issues">reporte</a>.
         </span>
         <span className={styles.date}>
