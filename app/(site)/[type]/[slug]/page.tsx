@@ -5,6 +5,7 @@ import Pagination from "@/components/Pagination"
 import { pageMetadata } from "@/lib/metadata"
 import { getAdjacentPosts, getAllPosts, getPostBySlug } from "@/lib/posts"
 import styles from "@/styles/blog-post.module.css"
+import PostDate from "@/components/PostDate"
 
 // Only the posts listed below exist; any other /x/y is a 404.
 export const dynamicParams = false
@@ -51,11 +52,7 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
 
         <div className={styles.syncWrap}>
           <p>
-            Publicado el{" "}
-            <time className="dt-published" dateTime={post.date}>
-              {post.date}
-            </time>{" "}
-            por{" "}
+            Publicado el <PostDate date={post.date} /> por{" "}
             <Link className="p-author h-card" href="/">
               José Leiva
             </Link>

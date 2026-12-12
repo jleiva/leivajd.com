@@ -56,9 +56,4 @@ components/       React components
 content/posts/    the posts, by year
 lib/              posts loading, Markdown rendering, metadata, site settings
 styles/           global CSS and CSS Modules
-scripts/          verify.ts (see below)
 ```
-
-## Verifying against the old site
-
-`npm run build && npm run verify` compares the site with a local snapshot of the previous Gatsby site in `baseline/` (not in git) and fails on any unexpected difference in URLs, page content, the RSS feed or microformats. It was used for the Gatsby → Next.js migration; without `baseline/` it exits with a message.

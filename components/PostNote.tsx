@@ -1,6 +1,7 @@
 import Link from "next/link"
 import type { Post } from "@/lib/posts"
 import styles from "@/styles/post-note.module.css"
+import PostDate from "./PostDate"
 
 // A "note" in a list: no title, the date links to the note's page.
 export default function PostNote({ post }: { post: Post }) {
@@ -10,9 +11,7 @@ export default function PostNote({ post }: { post: Post }) {
         <p>
           Publicado el{" "}
           <Link href={post.slug} className="u-url" rel="bookmark">
-            <time className="dt-published" dateTime={post.date}>
-              {post.date}
-            </time>
+            <PostDate date={post.date} />
           </Link>{" "}
           {post.tweet && (
             <span className={styles.sync}>

@@ -1,5 +1,6 @@
 import type { Post } from "@/lib/posts"
 import styles from "@/styles/post-link.module.css"
+import PostDate from "./PostDate"
 
 // A "recordar" post in a list: the title links to the external resource.
 export default function PostLink({ post }: { post: Post }) {
@@ -14,9 +15,7 @@ export default function PostLink({ post }: { post: Post }) {
         </a>
       </h3>
       <div className={styles.metadata}>
-        <time className="dt-published" dateTime={post.date}>
-          {post.date}
-        </time>
+        <PostDate date={post.date} />
       </div>
       <div
         className={styles.content}

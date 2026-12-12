@@ -15,7 +15,7 @@ export interface Post {
   type: PostType
   /** The last URL segment, without the leading slash. */
   path: string
-  /** Kept as the raw "YYYY-MM-DD" string; never parsed, to avoid timezone shifts. */
+  /** The raw "YYYY-MM-DD" string; <PostDate> formats it for display, in UTC. */
   date: string
   title?: string
   tags?: string[]
