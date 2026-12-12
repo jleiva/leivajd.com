@@ -1,3 +1,4 @@
+import Link from "next/link"
 import type { Post } from "@/lib/posts"
 import styles from "@/styles/home.module.css"
 import PostArticle from "./PostArticle"
@@ -8,7 +9,7 @@ import PostNote from "./PostNote"
 export default function PostEntry({ post }: { post: Post }) {
   const isNote = post.type === "note"
   return (
-    <div className={`h-entry hentry ${isNote ? styles.note : styles.post}`}>
+    <div className={`h-entry ${isNote ? styles.note : styles.post}`}>
       {post.type === "recordar" ? (
         <PostLink post={post} />
       ) : isNote ? (
@@ -16,6 +17,10 @@ export default function PostEntry({ post }: { post: Post }) {
       ) : (
         <PostArticle post={post} />
       )}
+      {/* Invisible author, so every entry in a feed has one (IndieWeb authorship). */}
+      <Link className="p-author h-card" href="/" prefetch={false} hidden>
+        José Leiva
+      </Link>
     </div>
   )
 }

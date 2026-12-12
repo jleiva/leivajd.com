@@ -32,11 +32,6 @@ export default function PostNote({ post }: { post: Post }) {
         className={`e-content ${styles.content}`}
         dangerouslySetInnerHTML={{ __html: post.html }}
       />
-      <footer>
-        <Link className={`h-card u-url ${styles.hide}`} href="/">
-          <span className="p-name">José Leiva</span>
-        </Link>
-      </footer>
     </>
   )
 }

@@ -1,11 +1,13 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { Fragment } from "react"
 import { notFound } from "next/navigation"
 import Pagination from "@/components/Pagination"
+import PostDate from "@/components/PostDate"
 import { pageMetadata } from "@/lib/metadata"
 import { getAdjacentPosts, getAllPosts, getPostBySlug } from "@/lib/posts"
 import styles from "@/styles/blog-post.module.css"
-import PostDate from "@/components/PostDate"
+import linkStyles from "@/styles/post-link.module.css"
 
 // Only the posts listed below exist; any other /x/y is a 404.
 export const dynamicParams = false
@@ -34,7 +36,7 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
   return (
     <>
       <div className={`h-entry ${styles.postWrap}`}>
-        <span className={`p-category ${styles.category}`}>{post.type}</span>
+        <span className={styles.category}>{post.type}</span>
         {post.runLog && (
           <span className={styles.sync}>
             <a href={post.runLog} className="u-syndication">
@@ -43,7 +45,18 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
           </span>
         )}
         {post.title && (
-          <h1 className={`p-name ${styles.postTitle}`}>{post.title}</h1>
+          <h1 className={`p-name ${styles.postTitle}`}>
+            {post.externalUrl ? (
+              <a
+                className={`u-bookmark-of h-cite ${linkStyles.external}`}
+                href={post.externalUrl}
+              >
+                {post.title}
+              </a>
+            ) : (
+              post.title
+            )}
+          </h1>
         )}
         <div
           className={`e-content ${styles.post}`}
@@ -52,7 +65,11 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
 
         <div className={styles.syncWrap}>
           <p>
-            Publicado el <PostDate date={post.date} /> por{" "}
+            Publicado el{" "}
+            <Link className="u-url" href={post.slug}>
+              <PostDate date={post.date} />
+            </Link>{" "}
+            por{" "}
             <Link className="p-author h-card" href="/">
               José Leiva
             </Link>
@@ -60,7 +77,13 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
           <p className={styles.meta}>
             {post.tags && post.tags.length > 0 && (
               <span>
-                Tags: <span className="p-category">{post.tags.join(", ")}</span>
+                Tags:{" "}
+                {post.tags.map((tag, i) => (
+                  <Fragment key={tag}>
+                    {i > 0 && ", "}
+                    <span className="p-category">{tag}</span>
+                  </Fragment>
+                ))}
               </span>
             )}
             {post.tweet && (

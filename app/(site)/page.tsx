@@ -39,7 +39,7 @@ export default function Home() {
           es la casa <em>online</em> de{" "}
           <span className="p-name">José Leiva</span>, un{" "}
           <span className="p-job-title">web developer</span> que vive en{" "}
-          <span className="p-region">Liberia</span>,{" "}
+          <span className="p-locality">Liberia</span>,{" "}
           <span className="p-country-name">Costa Rica</span>.{" "}
           <span className="p-note">
             Actualmente trabajo para{" "}
@@ -61,7 +61,7 @@ export default function Home() {
         </ul>
       </aside>
 
-      <div className={`h-feed hfeed ${styles.feedWrap}`}>
+      <div className={`h-feed ${styles.feedWrap}`}>
         <div className={styles.block}>
           <h2 className="p-name">
             Del <Link href="/blog">blog</Link>
