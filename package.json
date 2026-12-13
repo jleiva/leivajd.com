@@ -18,7 +18,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,css}\""
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,css}\"",
+    "photo": "node scripts/photo.mts"
   },
   "dependencies": {
     "gray-matter": "4.0.3",
@@ -41,6 +42,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "prettier": "3.10.1",
+    "sharp": "0.35.6",
     "typescript": "^5"
   }
 }

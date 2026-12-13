@@ -1,0 +1,38 @@
+.photos {
+  display: grid;
+  gap: 0.75em;
+  margin: 0.75em 0;
+  max-width: 800px;
+}
+
+/* Portrait photos never get taller than the screen. */
+.photo {
+  display: block;
+  height: auto;
+  max-height: 85vh;
+  max-width: 100%;
+  width: auto;
+}
+
+.title {
+  font-size: 1em;
+  margin: 0;
+}
+
+.metadata {
+  color: #7c7c7a;
+  font-size: 0.7125em;
+  margin: 0.75em 0;
+}
+
+.metadata a {
+  color: #7c7c7a;
+}
+
+.caption {
+  font-size: 0.8125em;
+}
+
+.caption p {
+  margin-top: 0;
+}

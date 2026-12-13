@@ -4,8 +4,10 @@ import { Fragment } from "react"
 import { notFound } from "next/navigation"
 import Pagination from "@/components/Pagination"
 import PostDate from "@/components/PostDate"
+import PostPhotos from "@/components/PostPhotos"
 import { pageMetadata } from "@/lib/metadata"
 import { getAdjacentPosts, getAllPosts, getPostBySlug } from "@/lib/posts"
+import { site } from "@/lib/site"
 import styles from "@/styles/blog-post.module.css"
 import linkStyles from "@/styles/post-link.module.css"
 
@@ -23,7 +25,17 @@ export async function generateMetadata(
   const post = getPostBySlug(type, slug)
   if (!post) return {}
   // Untitled notes keep the site's default title (the Gatsby site left it empty).
-  return pageMetadata({ title: post.title, description: post.excerpt })
+  const photo = post.photos?.[0]
+  return pageMetadata({
+    title: post.title,
+    description: post.excerpt,
+    image: photo && {
+      url: `${site.url}${photo.src}`,
+      width: photo.width,
+      height: photo.height,
+      alt: photo.alt,
+    },
+  })
 }
 
 export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
@@ -32,6 +44,10 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
   if (!post) notFound()
 
   const { previous, next } = getAdjacentPosts(post.slug)
+  // POSSE copies of the post, linked as u-syndication.
+  const syndication: [string, string][] = []
+  if (post.tweet) syndication.push(["Twitter", post.tweet])
+  if (post.instagram) syndication.push(["Instagram", post.instagram])
 
   return (
     <>
@@ -58,6 +74,7 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
             )}
           </h1>
         )}
+        {post.photos && <PostPhotos photos={post.photos} />}
         <div
           className={`e-content ${styles.post}`}
           dangerouslySetInnerHTML={{ __html: post.html }}
@@ -86,12 +103,17 @@ export default async function PostPage(props: PageProps<"/[type]/[slug]">) {
                 ))}
               </span>
             )}
-            {post.tweet && (
+            {syndication.length > 0 && (
               <span className={styles.sync}>
                 También en{" "}
-                <a href={post.tweet} className="u-syndication">
-                  Twitter
-                </a>
+                {syndication.map(([name, url], i) => (
+                  <Fragment key={url}>
+                    {i > 0 && ", "}
+                    <a href={url} className="u-syndication">
+                      {name}
+                    </a>
+                  </Fragment>
+                ))}
               </span>
             )}
           </p>

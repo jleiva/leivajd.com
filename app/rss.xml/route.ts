@@ -1,4 +1,6 @@
-import { getAllPosts } from "@/lib/posts"
+import fs from "node:fs"
+import path from "node:path"
+import { getAllPosts, type Post } from "@/lib/posts"
 import { site } from "@/lib/site"
 
 // Built once at build time (GET handlers are dynamic by default).
@@ -10,6 +12,7 @@ export function GET() {
   const items = getAllPosts()
     .map(post => {
       const url = `${site.url}${post.slug}`
+      const photo = post.photos?.[0]
       return [
         "<item>",
         `<title>${cdata(post.title ?? "No title")}</title>`,
@@ -17,7 +20,10 @@ export function GET() {
         `<link>${url}</link>`,
         `<guid isPermaLink="false">${url}</guid>`,
         `<pubDate>${new Date(`${post.date}T00:00:00Z`).toUTCString()}</pubDate>`,
-        `<content:encoded>${escapeXml(post.html)}</content:encoded>`,
+        photo
+          ? `<enclosure url="${site.url}${photo.src}" length="${fileSize(photo.src)}" type="image/jpeg"/>`
+          : "",
+        `<content:encoded>${escapeXml(photosHtml(post) + post.html)}</content:encoded>`,
         "</item>",
       ].join("")
     })
@@ -39,6 +45,20 @@ export function GET() {
   return new Response(xml, {
     headers: { "Content-Type": "application/xml; charset=utf-8" },
   })
+}
+
+// Feed readers don't see the page, so photo posts carry their photos inline.
+function photosHtml(post: Post): string {
+  return (post.photos ?? [])
+    .map(
+      p =>
+        `<p><img src="${site.url}${p.src}" alt="${escapeXml(p.alt)}" width="${p.width}" height="${p.height}"></p>`,
+    )
+    .join("")
+}
+
+function fileSize(src: string): number {
+  return fs.statSync(path.join(process.cwd(), "public", src)).size
 }
 
 function cdata(text: string): string {

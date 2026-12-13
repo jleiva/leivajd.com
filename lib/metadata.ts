@@ -12,14 +12,26 @@ import { site } from "./site"
 export function pageMetadata({
   title,
   description = site.description,
-}: { title?: string; description?: string } = {}): Metadata {
+  image,
+}: {
+  title?: string
+  description?: string
+  /** Absolute URL; a photo post's first photo. */
+  image?: { url: string; width: number; height: number; alt: string }
+} = {}): Metadata {
   const socialTitle = title ?? site.title
   return {
     ...(title && { title }),
     description,
-    openGraph: { title: socialTitle, description, type: "website" },
+    openGraph: {
+      title: socialTitle,
+      description,
+      type: "website",
+      ...(image && { images: [image] }),
+    },
     twitter: {
-      card: "summary",
+      card: image ? "summary_large_image" : "summary",
+      ...(image && { images: [{ url: image.url, alt: image.alt }] }),
       creator: site.author,
       title: socialTitle,
       description,
