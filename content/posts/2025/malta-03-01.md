@@ -1,0 +1,37 @@
+---
+path: "/malta-03-01"
+date: "2025-03-01"
+type: "foto"
+photos:
+  - src: "/photos/2025/malta-03-01-1.jpg"
+    alt: "El ala de un avión sobre las nubes, con el horizonte iluminado por el amanecer."
+  - src: "/photos/2025/malta-03-01-2.jpg"
+    alt: "Bolsas de productos de cannabis con nombres como Silver Haze y Pineapple Express, colgadas en la pared de una tienda."
+  - src: "/photos/2025/malta-03-01-3.jpg"
+    alt: "Una bahía con botes y edificios blancos alrededor, vista desde un paseo con baranda y faroles, bajo un cielo azul."
+  - src: "/photos/2025/malta-03-01-4.jpg"
+    alt: "Un plato con bistec, papas fritas, aros de cebolla y guisantes, junto a una pinta de Guinness en un pub."
+  - src: "/photos/2025/malta-03-01-5.jpg"
+    alt: "Una bahía con botes anclados y una costa baja al fondo, al atardecer."
+  - src: "/photos/2025/malta-03-01-6.jpg"
+    alt: "La fachada de una iglesia de piedra color miel con columnas y una puerta en arco, vista desde abajo."
+  - src: "/photos/2025/malta-03-01-7.jpg"
+    alt: "El interior de la Concatedral de San Juan en La Valeta: bóveda pintada, paredes doradas y piso de lápidas de mármol de colores."
+  - src: "/photos/2025/malta-03-01-8.jpg"
+    alt: "«La decapitación de San Juan Bautista» de Caravaggio, en su marco dorado dentro del oratorio de la concatedral."
+  - src: "/photos/2025/malta-03-01-9.jpg"
+    alt: "Una línea de tiempo en el piso de un museo con cuadros de Caravaggio, como «Judith decapitando a Holofernes» de 1599."
+  - src: "/photos/2025/malta-03-01-10.jpg"
+    alt: "«San Jerónimo escribiendo» de Caravaggio: un anciano con manto rojo escribe junto a una calavera."
+  - src: "/photos/2025/malta-03-01-11.jpg"
+    alt: "Un plato de espaguetis con mariscos, camarones y mejillones, con copas de vino blanco en una mesa de restaurante."
+  - src: "/photos/2025/malta-03-01-12.jpg"
+    alt: "Carrozas de carnaval con muñecos gigantes de caricatura en una calle llena de gente, bajo un cielo azul."
+  - src: "/photos/2025/malta-03-01-13.jpg"
+    alt: "La fachada rosada de la tienda de waffles Mr. Dick en Paceville, con letreros de neón y bancos altos afuera."
+  - src: "/photos/2025/malta-03-01-14.jpg"
+    alt: "Una bahía de noche con restaurantes iluminados en la orilla y edificios con luces de colores al fondo."
+tags: ["Viajes", "Malta"]
+---
+
+Photo dump 🇲🇹
